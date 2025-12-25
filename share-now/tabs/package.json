@@ -9,7 +9,7 @@
     "@microsoft/teams-js": "^2.2.0",
     "@microsoft/teamsfx": "^2.0.0",
     "@uifabric/icons": "^7.5.23",
-    "axios": "^0.21.1",
+    "axios": "^1.13.2",
     "bootstrap": "5.0.1",
     "i18next": "^20.2.4",
     "i18next-xhr-backend": "^3.2.2",

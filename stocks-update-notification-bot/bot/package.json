@@ -23,7 +23,7 @@
         "@microsoft/adaptivecards-tools": "^1.0.0",
         "@microsoft/teamsfx": "^2.0.0",
         "botbuilder": "~4.15.0",
-        "lodash": "^4.17.21"
+        "lodash": "^4.17.23"
     },
     "devDependencies": {
         "@azure/functions": "^1.2.3",

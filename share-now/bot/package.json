@@ -20,7 +20,7 @@
     "dependencies": {
         "@microsoft/teamsfx": "^2.0.0",
         "adaptivecards": "^2.9.0",
-        "axios": "^0.21.1",
+        "axios": "^1.13.5",
         "botbuilder": "~4.11.0",
         "replace": "^1.2.0",
         "restify": "~8.5.1",
